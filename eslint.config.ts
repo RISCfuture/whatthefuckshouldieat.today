@@ -4,7 +4,15 @@ import pluginVue from 'eslint-plugin-vue'
 
 export default tseslint.config(
   {
-    ignores: ['dist', 'node_modules', '.yarn', '.pnp.cjs', '.pnp.loader.mjs'],
+    ignores: [
+      'test-results/**',
+      'playwright-report/**',
+      'dist',
+      'node_modules',
+      '.yarn',
+      '.pnp.cjs',
+      '.pnp.loader.mjs',
+    ],
   },
   js.configs.recommended,
   ...tseslint.configs.strictTypeChecked,

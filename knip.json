@@ -7,5 +7,6 @@
   "ignoreExportsUsedInFile": true,
   "rules": {
     "exports": "error"
-  }
+  },
+  "ignoreDependencies": ["@typescript/native"]
 }
